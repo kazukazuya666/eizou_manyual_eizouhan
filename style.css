@@ -1,0 +1,193 @@
+/* ==========================================
+   📖 現場マニュアル用スタイル (style.css)
+   ========================================== */
+
+/* 1. 全体・レイアウト */
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f4f7f9;
+  color: #333;
+  margin: 0;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* 縦方向のはみ出しを防止 */
+  min-height: 100vh;
+}
+
+.container {
+  background: #ffffff;
+  max-width: 600px; /* PCでの見やすさを維持 */
+  width: 100%;     /* スマホで絶対にはみ出さない */
+  box-sizing: border-box;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  border: 2px solid #eef2f5;
+  margin: 0 auto;
+}
+
+/* 2. 検索バー周り */
+.search-wrapper {
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  width: 100%;
+  box-sizing: border-box;
+  /* 右側に 45px の大きな余白を確保し、✕ボタンとの重なりを防止 */
+  padding: 12px 45px 12px 16px;
+  font-size: 16px !important; /* iOSでの自動ズーム防止 */
+  border: 2px solid #e0e6ed;
+  border-radius: 12px;
+  outline: none;
+  background-color: #ffffff;
+  color: #333;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color 0.2s;
+}
+
+.search-box:focus {
+  border-color: #4a90e2;
+}
+
+/* 検索クリア（✕）ボタン */
+.clear-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #e0e6ed;
+  color: #666;
+  border: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  z-index: 2;
+}
+
+.clear-btn:active {
+  background: #ccc;
+}
+
+/* 3. マニュアルカード・アコーディオン */
+.manual-item {
+  background: #ffffff;
+  border: 2px solid #eef2f5;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* カードタイトル */
+.manual-title {
+  padding: 16px;
+  min-height: 48px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #444;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+}
+
+.manual-title:active {
+  background: #eef5ff;
+}
+
+/* 右側のトグルアイコン（＋ / －）デザイン統一 */
+.toggle-icon {
+  color: #4a90e2;
+  font-family: Arial, sans-serif; /* 記号の太さを統一 */
+  font-size: 1.4rem;             /* 大きさを統一 */
+  font-weight: bold;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-left: 10px;
+  flex-shrink: 0;                /* つぶれ防止 */
+  transition: color 0.2s;
+}
+
+/* 開いている時（－表示時）のアイコンカラー */
+.manual-item.open .toggle-icon {
+  color: #ff6b6b;
+}
+
+/* 開閉本文エリア */
+.manual-content {
+  background: #f0f7ff;
+  border-top: 1px dashed #d0e3ff;
+  padding: 15px 18px;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  color: #333;
+  word-break: break-word;
+  box-sizing: border-box;
+}
+
+/* 4. 非表示用クラス & 検索マーカー */
+.hidden {
+  display: none !important;
+}
+
+mark {
+  background-color: #ffeb3b;
+  color: #000;
+  padding: 0 2px;
+  border-radius: 2px;
+  font-weight: bold;
+}
+/* 5.「サマラの場合」などの小見出し用スタイル */
+.section-heading {
+  font-size: 1.15rem;      /* 文字の大きさ */
+  font-weight: bold;       /* 太字 */
+  color: #ff6b6b;          /* 文字の色（赤オレンジ系） */
+  display: block;          /* 改行して独立させる */
+  margin-bottom: 10px;     /* 下に少し隙間を作る */
+  border-left: 4px solid #ff6b6b; /* 左側にワンポイントの縦線を入れる */
+  padding-left: 8px;       /* 縦線と文字の間の隙間 */
+}
+/* 6. 装飾（アドバイス・リンクボタン） */
+.manual-advice {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #fff4f4;
+  border-left: 3px solid #ff6b6b;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #d93838;
+}
+
+a.btn-link {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 20px;
+  color: #4a90e2;
+  font-weight: bold;
+}

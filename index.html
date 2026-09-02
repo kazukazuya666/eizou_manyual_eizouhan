@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>映像班マニュアル</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+
+<div class="container">
+  <h1>映像班マニュアル</h1>
+
+  <!-- 💡 検索バーエリア（基本はいじる必要ありません） -->
+  <div class="search-wrapper">
+    <input type="text" id="searchInput" class="search-box" placeholder="キーワードで探す（例：スチール, OBS, AUX）" oninput="filterManual()">
+    <button type="button" id="clearBtn" class="clear-btn hidden" onclick="clearSearch()">✕</button>
+  </div>
+
+
+  <!-- ===================================================
+       📖 マニュアル項目ここから（増やしたい場合はここを複製）
+       =================================================== -->
+    <!-- 電源の入れ方 -->
+       <div class="manual-item">
+      <!-- ▼ タイトル部分（見出し） -->
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">電源を入れる順番</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      
+      <!-- ▼ 中身・本文エリア -->
+      <div class="manual-content hidden">
+        <!-- 本文（改行したい場合は <br> を入れます） -->
+        <div class="content-body">
+          <span class="section-heading">サマラ</span>
+          <strong>【入力機器】</strong><br>
+          1. カメラ・PC(パワポ・QLab・Protools)<br>
+          <strong>【中継機器】</strong><br>
+          2. コンバーター・TPmini（ペアリングも）・UR44C<br>
+          <strong>【卓関連】</strong><br>
+          3. ATEM<br>
+          4. ATEM変換PC<br>
+          5. 映像卓(VR-120HD)<br>
+          <strong>【出力機器】</strong><br>
+          6. モニター・プロジェクター・録画PC<br>
+
+          <br>
+          <br>
+
+        <span class="section-heading">ゼミコン</span>
+          <strong>【入力機器】</strong><br>
+          1. カメラ・GoPro・PC（パワポ・QLab・Protools）<br>
+          <strong>【中継機器】</strong><br>
+          2. コンバーター・TPmini（ペアリングもする）・UR44C<br>
+          <strong>【卓関連】</strong><br>
+          3. VR-50HD・ATEM<br>
+          4. ATEM変換PC<br>
+          5. VR-120HD<br>
+          <strong>【出力機器】</strong><br>
+          6. モニター・プロジェクター・録画PC
+        </div>
+        
+        <!-- チーフのアドバイス（不要ならこの行ごと消してOK） -->
+        <div class="manual-advice">電源を切るときは全く逆の順番で行う</div>
+      </div>
+    </div>
+
+
+
+    <!-- Input/Output設定 -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">Input/Outputの設定</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">Inputの設定</span>
+            1. 液晶下にあるMODEのINPUT SELECTが赤くなっているのを確認（なっていなければ押す）<br>
+            2. SETUPを押す<br>
+            3. ポップアップが表示されたら右上のInputを押す<br>
+            4. INPUTの１〜８が表示されるのでその下の青文字を押す<br>
+            5. HDMIやSDIがあるのでケーブルに合わせたものを選択(配線図通りに)<br>
+            6. Stillという静止画の設定もある
+            7. ×を押して戻る<br>
+
+          <span class="section-heading">Outputの設定</span>
+            1. 液晶下にあるMODEのINPUT SELECTが赤くなっているのを確認（なっていなければ押す）<br>
+            2. SETUPを押す<br>
+            3. ポップアップが表示されたら右上のOutputを押す<br>
+            4. OUTPUTの画面が表示されるのでその下の青文字を押す<br>
+            5. MULTI-VIWもしくはPGMを押す<br>
+            6. MULTI-VIWは入力されている映像や静止画が全て表示される<br>
+            7. PGMは合成など行われた最終的に出力される映像が出力される<br>
+            8. 選択し×で戻る<br>
+
+        </div>
+        <div class="manual-advice">Inputでは１にはHDMI１、２にはSDI２など数字を合わせておくと分かりやすい<br>AUXという出力機能もある（後述）</div>
+      </div>
+    </div>
+
+
+
+  <!--　スチール -->
+  <div class="manual-item">
+    <!-- ▼ タイトル部分（見出し） -->
+    <div class="manual-title" onclick="toggleItem(this)">
+      <span class="title-text">スチール（Still）</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+
+    <!-- ▼ 中身・本文エリア -->
+    <div class="manual-content hidden">
+      <div class="content-body">
+        <span class="section-heading">入れる前に</span>
+          ・ファイル名は「半角英数字・記号」のみ<br>
+          ・USBメモリの第一階層（フォルダの外）に保存する<br>
+          ・拡張子は.jpgもしくは.pngにする
+        <span class="section-heading">やり方</span>
+          1. USBやSSDにデータを入れる<br>
+          2. 卓に挿し込む<br>
+          3. 本体右上のMENUからスチールを押す<br>
+          4. スチールを読み込むを押す<br>
+          5. スチールを押す<br>
+          6. ＊のついていないものを選択する<br>
+          7. EXITでひとつ戻り読み込むを押す<br>
+          8. ファイル名が表示されるので入れたい素材を選択<br>
+          9. OKを押す<br>
+          10. 画面下あたりのMODEのSETUPを押す<br>
+          11. INPUTを選択し、7または8に読み込んだスチールを割り当てる<br>
+          12. EXITまたは×から戻る<br>
+      </div>
+
+      <div class="manual-advice">めっちゃ分かりにくいのにあんまり使わないからわすれがち</div>
+    </div>
+  </div>
+
+
+
+  <!-- AUXについて -->
+  <div class="manual-item">
+    <div class="manual-title" onclick="toggleItem(this)">
+      <span class="title-text">AUXの設定</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="manual-content hidden">
+      <div class="content-body">
+          <span class="section-heading">AUXとは</span>
+            映像を出力するにはPVWもしくはPGMしかできないが、AUXを使うことによって、特定の映像を固定で出力することができる<br>
+            例：パワポの画面だけを演者の近くのモニターに出力する、特定のカメラの映像を録画したいなど
+
+          <span class="section-heading">AUXの設定方法</span>
+          1. 液晶下にあるMODEのAUXを押す<br>
+          2. 一番下のスイッチングのボタンからAUXに設定したい番号を押す<br>
+          3. その番号のボタンが緑に光るまで待つ<br>
+          4. AUXが押されたままその横にあるSETUPを押す<br>
+          5. AUX 1SourceをINPUT（設定したい映像の番号）タッチする<br>
+          6. AUXではなくINPUTを押す（赤く光る）<br>
+          7. ポップアップが表示されたら右上のOutputを押す<br>
+          8. 録画PCなどAUXを設定した映像を流したい機器が接続されている番号を押す<br>
+          9. AUX 1を選択<br>
+          10. ×で戻る<br>
+      </div>
+      <div class="manual-advice">ゼミコンで使いたいけどやったことないからできるかわかんない</div>
+    </div>
+  </div>
+
+
+
+  <!-- DSKについて -->
+  <div class="manual-item">
+    <div class="manual-title" onclick="toggleItem(this)">
+      <span class="title-text">DSKの設定</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="manual-content hidden">
+      <div class="content-body">
+        <span class="section-heading">DSKとは</span>
+          DSKとは入力された映像またはスチールの緑もしくは青の部分を透過し、合成するというもの<br>
+          例：パワポの歌詞
+        
+        <span class="section-heading">DSKの設定方法</span>
+          1. DSK 1（２を設定するときも同じ）にあるSETUPを選択する<br>
+          2. ボタンが緑に光、ポップアップが表示される<br>
+          3. 右上をEditにする<br>
+          4. DSK Typeという項目があるのでそこをChroma Keyにする<br>
+          5. DSK Sourceという項目を選択し、パワポが入力されている番号を選択<br>
+          6. DSKにあるPGMのボタンを押すと映像が合成される<br>
+          7. PGMのボタンをもう一度押すと合成が解除される<br>
+        <span class="section-heading">もし合成されなかったら</span>
+          1. ポップアップのEdit横のChromaを選択<br>
+          2. Chroma Settingからカラーの選択や色相中心位置、色相幅を調節することで合成される<br>
+      </div>
+      <div class="manual-advice">これは絶対使うから使えるようになろう</div>
+    </div>
+  </div>
+
+
+
+  <!-- ATEM -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">ATEM</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+
+
+  <!-- OBS -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">OBS</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+
+
+  <!-- QLab -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">QLab</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+
+
+  <!-- Protools -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">Protools</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+
+    
+  <!-- GoPro -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">GoPro</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+
+
+  <!-- TP mini -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">TP mini (ワイヤレス送受信機)</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+
+
+  <!-- 予備１ -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">予備</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+
+
+  <!-- 資料作り -->
+    <div class="manual-item">
+      <div class="manual-title" onclick="toggleItem(this)">
+        <span class="title-text">チーフへ</span>
+        <span class="toggle-icon">＋</span>
+      </div>
+      <div class="manual-content hidden">
+        <div class="content-body">
+          <span class="section-heading">見出し</span>
+            ここに手順や本文を入力します。<br>
+            改行したいときは文末に br タグをつけます。
+        </div>
+        <div class="manual-advice">🗣️ ワンポイントアドバイスがあればここに入力</div>
+      </div>
+    </div>
+
+  <!-- ===================================================
+       📖 マニュアル項目ここまで
+       =================================================== -->
+
+
+  <!-- クイズページ等へのリンクボタン -->
+  <a href="https://kazukazuya666.github.io/eizou_quiz_2026/" class="btn btn-link">クイズはここからできるよ</a>
+</div>
+
+<!-- JavaScriptの読み込み -->
+<script src="script.js"></script>
+</body>
+</html>
