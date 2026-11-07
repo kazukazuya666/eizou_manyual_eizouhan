@@ -103,6 +103,7 @@ function clearHighlightsAndReset() {
     if (item.dataset.originalTitle) titleTextEl.innerHTML = item.dataset.originalTitle;
     if (contentBodyEl && item.dataset.originalBody) contentBodyEl.innerHTML = item.dataset.originalBody;
     if (adviceEl && item.dataset.originalAdvice) adviceEl.innerHTML = item.dataset.originalAdvice;
+    
 
     // 検索を消した時は全閉じに戻す
     item.classList.remove("open");

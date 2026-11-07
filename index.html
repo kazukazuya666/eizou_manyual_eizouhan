@@ -10,7 +10,7 @@
 <body>
 
 <div class="container">
-  <h1>映像班マニュアル</h1>
+  <h1>映像機材説明</h1>
 
   <!-- 💡 検索バーエリア（基本はいじる必要ありません） -->
   <div class="search-wrapper">
@@ -213,7 +213,7 @@
           10. ×で戻る<br>
       </div>
       <br>
-      <div class="manual-advice">ゼミコンで使いたいけどやったことないからできるかわかんない</div>
+      <div class="manual-advice">図書の卓なら最大で３個AUXを作ることができる</div>
     </div>
   </div>
 
@@ -281,7 +281,7 @@
       <div class="manual-content hidden">
         <div class="content-body">
           <span class="section-heading">OBSの使い方</span>
-            Webページからダウンロードできる（Appstoreにあるのは別物だから注意！）
+            Webページからダウンロードできる（Appstoreとかにあるのは別物だから注意！）
             起動する前にカメラなど映像出力機器と繋げる。そうしないと映像が認識されないことがある<br>
             フルスクリーンにしてしまうとタブが変わることにより、うまく出力されなくなるので画面サイズは確認する。<br>
             録画する時は右下の録画開始を押す<br>
@@ -330,7 +330,7 @@
   <!-- QLab -->
     <div class="manual-item">
       <div class="manual-title" onclick="toggleItem(this)">
-        <span class="title-text">QLab（作成中）</span>
+        <span class="title-text">QLab</span>
         <span class="toggle-icon">＋</span>
       </div>
       <div class="manual-content hidden">
@@ -362,9 +362,20 @@
           8. スペースキーを押すとどんどん進んでっちゃうから連打注意<br>
           9. 本番中、ほんとに困ったら映像卓で画面を切り替えてもらったあとescキーを押してなんとかする<br>
           <br>
+
+          <span class="section-heading">うまく再生されないとき</span>
+          1.右下にある設定マークを押す<br>
+          2.左に英語で「Video」があるのでそこを選択<br>
+          3.「Video OutPut」を選択し、「Video OutPut for all Cue」の項目からモニターやプロジェクターなどつなげているデバイスを選ぶ<br>
+          4.その横にある「Output Routing」を選択して、Deviceの項目をモニターやプロジェクターなどつなげているデバイスを選択<br>
+          5.右下のDoneを押す<br>
+          もしプロジェクターにうまく投影されないときは「Output Routing」にあるShowの項目にチェックを押す<br>
+          プロジェクター側で投影位置を調整する
+
+        
             
         </div>
-        <div class="manual-advice">・止めたいとき面倒だけどそれだけ覚えていれば直感的に操作できるはず<br>・１番最初に黒い背景を入れていない場合もしかしたらPCの画面がそのまま出力されちゃう可能性がある<br></div>
+        <div class="manual-advice">・止めたいとき面倒だけどそれだけ覚えていれば直感的に操作できるはず<br>・１番最初に黒い背景を入れていない場合タブの切り替えをする時にPCの画面がそのまま出力されちゃう可能性がある<br></div>
       </div>
     </div>
 
@@ -373,7 +384,7 @@
   <!-- Protools -->
     <div class="manual-item">
       <div class="manual-title" onclick="toggleItem(this)">
-        <span class="title-text">Protools（作成中）</span>
+        <span class="title-text">Protools</span>
         <span class="toggle-icon">＋</span>
       </div>
       <div class="manual-content hidden">
@@ -384,27 +395,34 @@
             編集画面が出てきたらOK<br>
             ⌘＋＝を使うことでミックスウィンドウに移動できる<br>
             編集ウィンドウは音源をカットしたりできる<br>
-            ミックスウィンドウではI/O設定やフェーダーなどの画面
-            <span class="section-heading">音源の入れ方２パターンある</span>
-            プロジェクトの共有ファイルから映像作品の音源、演奏だと同期音源があればダウンロードする<br>
-            ウィンドウのTracksからNewをクリック<br>
-            トラックの設定が出てくるがそのままOKをクリック<br>
-              <span class="section-heading">１つ目のやり方</span>
-            トラックが作成できたらFileからInportをクリック<br>
-            Audioをクリックして入れる素材を選択する<br>
-            真ん中あたりにCopyがあるのでそこを押してからInportを繰り返す<br>
-            <span class="section-heading">2つ目のやり方</span>
-            FinderをProtoolsの上から開き、右横にClipとあるのでそこに一旦入れる<br>
-            ClipからTrackにドラッグする<br>
-            これをやらないとファイルに音源が保存されないからもう一回開くと全部消える<br>
+            ミックスウィンドウではI/O設定やフェーダー（ボリューム）などの調整画面
+            <span class="section-heading">音源の入れ方</span>
+            1.Fileの中にあるImportからAudioを選択
+            2.ファイル選択画面が表示されたら入れたいデータを選択する<br>
+            3.選択したら下の方にCopyという項目があるのでそれをクリック<br>
+            4.次にどこに保存するかの画面が出てくるがそのままOKを押す（正確にはAudio File的な名前）<br>
+            5.ポップアップ表示されるのでNew Trackを選択してOK<br>
+            6.トラックに音源が追加される<br>
+            7.音源のところにカーソルを合わせると手のひらマークが出てくるのでそのマークが出た時にドラッグすると位置を変えられる<br>
+            8.本番では一つのトラックに入れたいのでトラックが1つにまとまるようにドラッグする<br>
             <span class="section-heading">クッリクの作り方</span>
-            ウィンドウにあるTrackから一番下にあるCreate Click Trackをクリック<br>
-            <br>
-            <br>
+            1.ウィンドウにあるTrackから一番下にあるCreate Click Trackをクリック<br>
+            2.1番下に新規項目が出てくるのでそれを選択<br>
+            3.画面右上にTEMPOという項目があるのでそこにカーソルを合わせて左右にドラッグするとテンポを変えることができる<br>
+            4.しかしこのままだと永遠にクリックが流れてしまうのでこれを音源と同じようにデータを変える必要がある<br>
+            5.画面左のあるトラックのクリックの名前が書かれているところを選択すると黒くなる<br>
+            6.その状態で右クリックをし、Comitを選択することで長さを変えたり、トラック間を移動することができる<br>
+            
             <span class="section-heading">再生しやすくする方法</span>
-            いちいち再生地点までやるのが面倒なので
+            いちいち再生地点までやるのが面倒なのでマーカーという機能を使う<br>
+            1.WindowのMarker Rocationをクリック
+            2.すると小さい画面が出てくる
+            3.マーカーしたい部分に再生バーを置く
+            4.キーボード1番右下の縦に細長い上矢印マークを押すとマーカーを作ることができる
+            5.小さい画面にMarker１などの名前が出るのでそこをダブルクリックして舐めを変更できる
+            6.そうすると小さい画面の中で流したい音源をクリックすると流したい位置まで飛ばすことができる
         </div>
-        <div class="manual-advice">ごめん！今は途中までしか書けてない</div>
+        <div class="manual-advice">手順は多いけど簡単ではあるから何回かやればやれるようになる</div>
       </div>
     </div>
 
@@ -413,7 +431,7 @@
   <!-- GoPro -->
     <div class="manual-item">
       <div class="manual-title" onclick="toggleItem(this)">
-        <span class="title-text">GoPro（作成中）</span>
+        <span class="title-text">GoPro</span>
         <span class="toggle-icon">＋</span>
       </div>
       <div class="manual-content hidden">
@@ -421,8 +439,9 @@
           <span class="section-heading">GoProについて</span>
             GoProは撮影しながら出力もすると熱がこもりやすいのでバッテリーは抜き、ACアダプターなどから給電しながら行う<br>
             Type-c充電器を使う<br>
-            ２台用意されているのでもし途中で録画が止まったら入れ替える（または2個セットしておき休憩時間になったらそのまんま入れ替える）<br>
-            本体側面のボタンを押すことで電源がつく
+            ２台用意されているのでもし途中で落ちたりして録画が止まったら入れ替える（落ちなかったら2個セットしておき休憩時間になったらそのまんま入れ替える）<br>
+            本体側面のボタンを押すことで電源がつく<br>
+            micro SDしか使えないので注意<br>
 
           <span class="section-heading">GoProの使い方</span>
             1. SDカードの初期化をするため画面を下にスワイプ<br>
@@ -440,7 +459,7 @@
 
 
         </div>
-        <div class="manual-advice">Go Proはほぼ使う時ないから調べたらなんとかなる</div>
+        <div class="manual-advice">GoProはほぼ使う時ないからわかんなくなったら調べたらなんとかなる</div>
       </div>
     </div>
 
@@ -463,7 +482,7 @@
             本体側面を見ると”HDMI IN”と書かれている方が送信機<br>
 
         </div>
-        <div class="manual-advice">見分けわかんなくなるけど、めっちゃよく見ると書いてある</div>
+        <div class="manual-advice">繋がらないことあるけれども距離を調整しながら繋がるまで粘る</div>
       </div>
     </div>
 
