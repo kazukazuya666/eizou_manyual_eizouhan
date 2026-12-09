@@ -18,7 +18,6 @@
     <button type="button" id="clearBtn" class="clear-btn hidden" onclick="clearSearch()">✕</button>
   </div>
 
-
   <!-- ===================================================
        📖 マニュアル項目ここから（増やしたい場合はここを複製）
        =================================================== -->
@@ -90,7 +89,6 @@
           5. 映像卓(VR-120HD)<br>
           <strong>【出力機器】</strong><br>
           6. モニター・プロジェクター・録画PC<br>
-
           <br>
           <br>
 
@@ -205,15 +203,15 @@
           2. 一番下のスイッチングのボタンからAUXに設定したい番号を押す<br>
           3. その番号のボタンが緑に光るまで待つ<br>
           4. AUXが押されたままその横にあるSETUPを押す<br>
-          5. AUX 1SourceをINPUT（設定したい映像の番号）タッチする<br>
+          5. AUX 1SourceをINPUT（設定したい映像の番号）をタッチする<br>
           6. AUXではなくINPUTを押す（赤く光る）<br>
           7. ポップアップが表示されたら右上のOutputを押す<br>
           8. 録画PCなどAUXを設定した映像を流したい機器が接続されている番号を押す<br>
-          9. AUX 1を選択<br>
+          9. AUX 1（選んだ番号）を選択<br>
           10. ×で戻る<br>
       </div>
       <br>
-      <div class="manual-advice">図書の卓なら最大で３個AUXを作ることができる</div>
+      <div class="manual-advice">最大で３個AUXを作ることができる</div>
     </div>
   </div>
 
@@ -229,7 +227,7 @@
       <div class="content-body">
         <span class="section-heading">DSKとは</span>
           DSKとは入力された映像またはスチールの緑もしくは青の部分を透過し、合成するというもの<br>
-          例：パワポの歌詞
+          例：パワポの歌詞やロゴ
         <br>
         <br>
         <span class="section-heading">DSKの設定方法</span>
@@ -245,6 +243,7 @@
         <span class="section-heading">もし合成されなかったら</span>
           1. ポップアップのEdit横のChromaを選択<br>
           2. Chroma Settingからカラーの選択や色相中心位置、色相幅を調節することで合成される<br>
+          3.パワポをクロマする場合色相中心位置が100から120あたりで合うはず
       </div>
       <br>
       <div class="manual-advice">これは絶対使うから使えるようになろう！</div>
@@ -281,7 +280,7 @@
       <div class="manual-content hidden">
         <div class="content-body">
           <span class="section-heading">OBSの使い方</span>
-            Webページからダウンロードできる（Appstoreとかにあるのは別物だから注意！）
+            Webページからダウンロードできる（Appstoreとかにあるのは別物or偽物だから注意！）
             起動する前にカメラなど映像出力機器と繋げる。そうしないと映像が認識されないことがある<br>
             フルスクリーンにしてしまうとタブが変わることにより、うまく出力されなくなるので画面サイズは確認する。<br>
             録画する時は右下の録画開始を押す<br>
@@ -291,7 +290,7 @@
           <span class="section-heading">設定方法</span>
           1. OBSをダウンロードしたら右下の設定を開く（歯車マークのとこは違うから注意）<br>
           2. プロパティの映像を開く<br>
-          3. 基本（キャンバス）解像度、出力（スケーリング）解像度を1920×1080に、FPSは60にする<br>
+          3. 基本（キャンバス）解像度、出力（スケーリング）解像度を1920×1080に、FPSは30または60にする<br>
           4. 出力を選択し録画までスクロール<br>
           5. 録画ファイルのパス（保存先）をデスクトップなど分かりやすいところに設定する<br>
           6. ファイルサイズは超高品質にする<br>
@@ -300,7 +299,7 @@
           <br>
           <br>
           <span class="section-heading">ATEM変換PCとして使う場合</span>
-          1. 画面左端上の＋から新規のシーンを作成（名前は変更しなくてもOK）<br>
+          1. 画面左端上の＋から新規のシーンを作成（名前は変更してもしなくてもOK）<br>
           2. 左下の＋マークを押し新規シーンを追加<br>
           3. 映像キャプチャデバイスから新しいソースを作成<br>
           4. プロバティが表示されるのでデバイスをATEMもしくはBlackMagic Design(表示はデバイスによって異なる)<br>
@@ -309,7 +308,9 @@
           7. キャンバス（表示されてる映像）をクリックする<br>
           8. 右クリック（トラックパッドなら二本指でクリック）<br>
           9. ソースプロジェクターを開くを選択<br>
-          10. VR-120HDを選択すると卓に映像がいく<br>
+          10. VR-120HDを選択すると卓に映像がいく（接続先にATEMを使う場合はBlack Magicと表示される）<br>
+          11.下にマイクと書かれたフェーダーがあるのでそこを1番下まで下げるか耳のマークをクリックして×表示にする <br>
+          →これやらないとPCのマイクから映像卓周辺の音声入ってしまうから注意！<br>
           <br>
           <br>
           <span class="section-heading">録画PCとして使う場合</span>
@@ -416,11 +417,11 @@
             <span class="section-heading">再生しやすくする方法</span>
             いちいち再生地点までやるのが面倒なのでマーカーという機能を使う<br>
             1.WindowのMarker Rocationをクリック
-            2.すると小さい画面が出てくる
+            2.小さい画面が出てくる
             3.マーカーしたい部分に再生バーを置く
-            4.キーボード1番右下の縦に細長い上矢印マークを押すとマーカーを作ることができる
-            5.小さい画面にMarker１などの名前が出るのでそこをダブルクリックして舐めを変更できる
-            6.そうすると小さい画面の中で流したい音源をクリックすると流したい位置まで飛ばすことができる
+            4.キーボード1番右下の縦に細長い上矢印マークを押すとマーカーを作ることができる（Mac Bookにはついてないから注意）
+            5.小さい画面にMarker１などの名前が出るのでそこをダブルクリックして名前を変更できる
+            6.小さい画面の中で流したい番号または音源をクリックすると流したい位置まで飛ばすことができる
         </div>
         <div class="manual-advice">手順は多いけど簡単ではあるから何回かやればやれるようになる</div>
       </div>
@@ -431,17 +432,20 @@
   <!-- GoPro -->
     <div class="manual-item">
       <div class="manual-title" onclick="toggleItem(this)">
-        <span class="title-text">GoPro</span>
+        <span class="title-text">GoPro（HERO 12 Black）</span>
         <span class="toggle-icon">＋</span>
       </div>
       <div class="manual-content hidden">
         <div class="content-body">
-          <span class="section-heading">GoProについて</span>
+          <span class="section-heading">GoPro（HERO 12 Black）について</span>
             GoProは撮影しながら出力もすると熱がこもりやすいのでバッテリーは抜き、ACアダプターなどから給電しながら行う<br>
             Type-c充電器を使う<br>
+            メディアモッドというものを使用する<br>
+            メディアモッドを着けた時液晶横に３箇所蓋がある<br>
+            その蓋の1番上にMicro HDMI、その下にType-Cケーブルを挿す<br>
             ２台用意されているのでもし途中で落ちたりして録画が止まったら入れ替える（落ちなかったら2個セットしておき休憩時間になったらそのまんま入れ替える）<br>
             本体側面のボタンを押すことで電源がつく<br>
-            micro SDしか使えないので注意<br>
+            micro SDカードしか使えないので注意(GoProのケース内に図書のSDカードがあるのでそれを使用する)<br>
 
           <span class="section-heading">GoProの使い方</span>
             1. SDカードの初期化をするため画面を下にスワイプ<br>
@@ -449,17 +453,18 @@
             3. リセットの中にあるSDカードをフォーマットをタップ<br>
             4. フォーマット（消去）をタップ<br>
             5. 本体の上側にあるシャッターボタンを長押しすると録画が開始される<br>
+            6. GoProはMicro HDMIしか使えないので注意！
             
             <span class="section-heading">画面表示の消し方</span>
             外部出力すると画面がそのまま出力されるので表示を消す必要がある<br>
-            1. 本体横の電源ボタンを一回押すと画面の下に表示が現れる<br>
-            2. その表示は数秒で消えてしまうが消えないうちに何回かボタンを押す<br>
+            1. 本体上の録画ボタンを押す<br>
+            2. 設定の画面表示が出るが数秒で消えてしまうので消えないうちに電源ボタンを何回か押す<br>
             3. 一番右に目のマークがあるのでそこが選択された状態で録画ボタンを押すと消える<br>
-            4. 電源ボタンを押すとまた表示される<br>
+            4. 録画ボタンを押すと再度表示される<br>
 
 
         </div>
-        <div class="manual-advice">GoProはほぼ使う時ないからわかんなくなったら調べたらなんとかなる</div>
+        <div class="manual-advice">外部出力すると本体の画面は黒くなりなにも映らなくなるから注意</div>
       </div>
     </div>
 
@@ -474,12 +479,14 @@
       <div class="manual-content hidden">
         <div class="content-body">
           <span class="section-heading">使い方</span>
-            送信機(カメラにつける方)はバッテリーから給電<br>
-            受信機(卓かATEMにつける方)はACアダプターから給電する<br>
+            TXと書かれた送信機(カメラにつける方)はバッテリーから給電<br>
+            RXと書かれた受信機(卓かATEMにつける方)はACアダプターから給電する<br>
             近くじゃないと反応しないが、近すぎてもダメなので距離としては3〜5mは離れるようにする
             <br>
-          <span class="section-heading">見分け方（分かりにくい）</span>
-            本体側面を見ると”HDMI IN”と書かれている方が送信機<br>
+          <span class="section-heading">TXとRXがわからなくなったとき</span>
+            どっちがどっちか見分けがつかないが本体側面に書かれている<br>
+            ２つ挿すとこがあるが”HDMI IN”と書かれている方が送信機<br>
+            ”HDMI OUT”が二つ書かれていたら受信機
 
         </div>
         <div class="manual-advice">繋がらないことあるけれども距離を調整しながら繋がるまで粘る</div>
