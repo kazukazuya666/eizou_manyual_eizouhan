@@ -52,6 +52,7 @@ function filterManual() {
     const contentEl = item.querySelector('.manual-content');
     const iconEl = item.querySelector('.toggle-icon');
 
+
     // 初回検索時に元のテキスト（HTML）を保存
     if (!item.dataset.originalTitle) item.dataset.originalTitle = titleTextEl.innerHTML;
     if (contentBodyEl && !item.dataset.originalBody) item.dataset.originalBody = contentBodyEl.innerHTML;
