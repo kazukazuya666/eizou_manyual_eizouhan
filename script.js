@@ -24,6 +24,8 @@ function toggleItem(titleEl) {
   }
 }
 
+
+
 // 2. 検索とマーカー表示＆自動展開
 function filterManual() {
   const inputEl = document.getElementById('searchInput');
